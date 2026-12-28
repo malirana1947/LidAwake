@@ -1,0 +1,15 @@
+# Build outputs
+*.exe
+*.pdb
+*.obj
+
+# Local runtime state
+original_lid_policy.txt
+
+# Editor / OS files
+.vscode/
+.vs/
+bin/
+obj/
+Thumbs.db
+Desktop.ini
