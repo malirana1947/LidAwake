@@ -4,7 +4,15 @@ A lightweight (~15 KB), zero-dependency Windows system tray utility that lets yo
 
 ## Install
 
-### Easiest: one-line install (PowerShell)
+### Winget (recommended)
+
+```powershell
+winget install malirana1947.LidAwake
+```
+
+Then run `LidAwake` from a terminal to start it, and left-click its tray icon to toggle ON/OFF. Update later with `winget upgrade malirana1947.LidAwake`.
+
+### One-line install (PowerShell)
 
 Open PowerShell and run:
 
